@@ -2,17 +2,17 @@ First-class
 -----------
 
 ### html
-- [ ] ejs
-- [ ] jade
-- [ ] markdown
-- [ ] handlebars
+- [x] ejs
+- [x] jade
+- [x] markdown
+- [x] handlebars
 
 ### css
-- [ ] sass
+- [x] sass
 - [ ] sss
 
 ### js
-- [ ] coffeescript
+- [x] coffeescript
 - [ ] babel
 
 Third-class
