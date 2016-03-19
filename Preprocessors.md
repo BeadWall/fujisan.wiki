@@ -13,7 +13,7 @@ First-class
 
 ### js
 - [x] coffeescript
-- [ ] babel
+- [x] babel
 
 Third-class
 -----------
