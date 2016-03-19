@@ -5,6 +5,7 @@ First-class
 - [ ] ejs
 - [ ] jade
 - [ ] markdown
+- [ ] handlebars
 
 ### css
 - [ ] sass
