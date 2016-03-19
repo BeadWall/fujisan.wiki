@@ -9,6 +9,7 @@ First-class
 
 ### css
 - [ ] sass
+- [ ] sss
 
 ### js
 - [ ] coffeescript
