@@ -112,4 +112,4 @@ Be aware of
 - [ ] stats/analytics
 - [ ] jspm
 - [ ] pajax
-- [ ] templates
+- [ ] jade templates
