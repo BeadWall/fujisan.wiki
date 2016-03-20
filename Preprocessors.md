@@ -5,8 +5,7 @@ First-class
 - [x] ejs
 - [x] jade
 - [x] markdown
-- [x] handlebars
-- [ ] nunjucks
+- [x] handlebarsh
 
 ### css
 - [x] sass
