@@ -27,7 +27,7 @@ Features
 - [ ] resource tree
 - [ ] data
 - [ ] yaml frontmatter
-- [ ] helpers
+- [x] helpers
 - [x] chained preprocessors i.e. `.html.md.hbs`, `.js.coffee.ejs`
 - [ ] environments
 - [x] public
