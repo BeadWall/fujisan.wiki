@@ -20,3 +20,4 @@ Second-class
 
 ### html
 - [ ] nunjucks
+- [ ] emblem
