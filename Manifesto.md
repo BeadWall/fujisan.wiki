@@ -113,3 +113,4 @@ Be aware of
 - [ ] jspm
 - [ ] pajax
 - [ ] jade templates
+- [ ] pug.js
