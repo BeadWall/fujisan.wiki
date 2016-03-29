@@ -9,7 +9,7 @@ First-class
 
 ### css
 - [x] sass
-- [ ] sss
+- [x] scss
 
 ### js
 - [x] coffeescript
@@ -21,3 +21,10 @@ Second-class
 ### html
 - [ ] nunjucks
 - [ ] emblem
+
+### css
+- [ ] stylus
+- [ ] sss
+
+### js
+- [ ] typescript
