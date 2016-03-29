@@ -1,12 +1,10 @@
-- [ ]
-
-## Dyatlovy mountains - proof of concepts
+## Dyatlovy mountains - proof of concepts [todo]
 - Half of the main static site generator features are in
 - Okay code quality
 - Slow
 - Key motif: chained preprocessors, initial code structure
 
-## [ ] Lenin mountains - sort of working
+## [ ] Lenin mountains - sort of working [todo]
 - Many of the main static site generator features are in
 - Good code quality, eslint, well tested
 - Slow
@@ -14,7 +12,7 @@
 - Support second-class preprocessors
 - Usable enough with gulp
 
-## [ ] ??? - good enough
+## [ ] ??? - good enough [todo]
 - Most of static site generator features are in
 - Good code quality, extensibility
 - Fast enough
