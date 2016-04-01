@@ -38,8 +38,8 @@ Features
 ### Building html
 
 - [x] pages
-- [ ] partials
-- [ ] layouts
+- [x] partials
+- [x] layouts
 - [ ] markdown + hbs/ejs
 - [ ] dynamic names for pages, i.e. a page for each image in folder X
 
@@ -112,5 +112,5 @@ Be aware of
 - [ ] stats/analytics
 - [ ] jspm
 - [ ] pajax
-- [ ] jade templates
+- [x] jade templates
 - [ ] pug.js
