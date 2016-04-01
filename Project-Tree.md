@@ -29,7 +29,7 @@ complex
 ├── package.json
 ├── source
 │   ├── data
-│   ├── files
+│   ├── embeds
 │   ├── helpers
 │   ├── images
 │   ├── javascripts
