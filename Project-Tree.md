@@ -20,6 +20,7 @@ complex
 ├── build
 ├── configuration
 │   ├── environment
+│   ├── extensions
 │   └── middleware
 ├── deploy
 ├── gulpfile.js
