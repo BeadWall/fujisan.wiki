@@ -1,4 +1,4 @@
-## Dyatlovy mountains - proof of concepts [todo]
+## Dyatlovy mountains - proof of concepts [V]
 - Half of the main static site generator features are in
 - Okay code quality
 - Slow
